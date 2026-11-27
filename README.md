@@ -1,0 +1,33 @@
+![Huy Nguyen banner](banner.png)
+
+<img src="profile.jpg" alt="Huy Nguyen headshot" width="170" align="right" />
+
+## Computer Science @ UIC '28 | C++ & Data Structures | Best App Winner, JPMorgan Chase Generation Tech | Seeking Summer 2027 SWE Internships
+
+📧 [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com) · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · 📄 [Resume](resume.pdf)
+
+---
+
+### Hello, my name is Huy, and welcome to my portfolio!
+
+I got into coding through web development at Von Steuben Metro Science High School in Chicago, where I earned my CIW Site Development Associate and CIW Advanced HTML5 & CSS3 Specialist certifications. In my senior year I joined **Generation Tech** at JPMorgan Chase's Chase Tower. Mentored by a Chase software engineer, my team of students from different Chicago high schools built a clean-water access app and won **Best App out of 8 teams**. That was the first time I saw something I helped build solve a real problem, and I've wanted to keep doing that ever since.
+
+<!-- ✏️ Swap in your own sentence about what hooked you on CS. The rubric marks down intros that sound generic. -->
+
+Today I'm a junior studying **Computer Science at the University of Illinois Chicago (UIC)**, focused on **C++, data structures, and algorithms**. I've built a navigation system that finds the shortest walking route across campus using **Dijkstra's algorithm** on real OpenStreetMap data, and a program that cracks secret messages using a **hill-climbing search**. I also work as a cashier at Whole Foods, where I've learned to stay calm during rushes and explain things clearly to all kinds of people. I'm bilingual in English and Vietnamese.
+
+Next, I'm looking for a **Summer 2027 software engineering internship** where I can contribute to a real codebase, write well-tested code, and grow as an engineer on a team. Take a look at my projects below, and feel free to reach out!
+
+**Technical Skills**
+- **Languages:** C++, C, Python, Java, HTML5, CSS3
+- **Computer Science:** Data Structures (hash maps, AVL trees, binary heaps, graphs), Algorithms (Dijkstra's, BFS/DFS, Kruskal's MST, hill climbing), Object-Oriented Programming, Dynamic Memory Management
+- **Tools:** Git, GitHub, VS Code, Make, Linux command line
+
+---
+
+### Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[UIC Campus Navigator](https://github.com/hwecn/uic-campus-navigator)** | Finds the shortest walking route between any two UIC buildings and draws it on an interactive map. Includes a video walkthrough. | C++, Graphs, Dijkstra's Algorithm, JSON |
+| **[Cipher Breaker](https://github.com/hwecn/cipher-breaker)** | Encrypts messages and cracks unknown Caesar and substitution ciphers without the key by scoring how "English" the text looks. | C++, Search Algorithms, String Processing |
