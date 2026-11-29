@@ -1,10 +1,10 @@
 ![Huy Nguyen banner](banner.png)
 
-<img src="profile.jpg" alt="Huy Nguyen headshot" width="170" align="right" />
+<img src="picc.png" alt="Huy Nguyen headshot" width="170" align="right" />
 
 ## Computer Science @ UIC '28 | C++, JavaScript & Algorithms | Best App Winner, JPMorgan Chase Generation Tech | Seeking Summer 2027 SWE Internships
 
-📧 [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com) · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · 📄 [Resume](https://github.com/hwecn/hwecn/blob/main/resume.pdf)
+📧 [huynguyen1738@gmail.com](mailto:huynguyen1738@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/huy-nguyen-bb9632255) · 📄 [Resume](huynguyenresum.pdf)
 
 ---
 
