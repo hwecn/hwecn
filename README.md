@@ -1,6 +1,6 @@
-![Huy Nguyen banner](banner.png)
+![Huy Nguyen banner](bann.jpeg)
 
-<img src="profile.jpg" alt="Huy Nguyen headshot" width="170" align="right" />
+<img src="picc.png" alt="Huy Nguyen headshot" width="170" align="right" />
 
 ## Computer Science @ UIC '28 | C++ & Data Structures | Best App Winner, JPMorgan Chase Generation Tech | Seeking Summer 2027 SWE Internships
 
