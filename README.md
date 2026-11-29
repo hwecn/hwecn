@@ -4,7 +4,7 @@
 
 ## Computer Science @ UIC '28 | C++ & Data Structures | Best App Winner, JPMorgan Chase Generation Tech | Seeking Summer 2027 SWE Internships
 
-📧 [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com) · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · 📄 [Resume](resume.pdf)
+📧 [huynguyen1738@gmail.com](mailto:huynguyen1738@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/huy-nguyen-bb9632255) · 📄 [Resume](resume.pdf)
 
 ---
 
