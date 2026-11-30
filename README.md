@@ -36,6 +36,6 @@ Spaced Repetition
 | Project | What it does | Built with |
 |---|---|---|
 | **[Pathfinding Visualizer](https://github.com/hwecn/pathfinding-visualizer)** · [Live demo](https://hwecn.github.io/pathfinding-visualizer/) | Create a maze or draw walls and then multiple pathfinding algorithms can find the shortest path to the goal step by step. A\*, Dijkstra's, BFS and DFS are all implemented. | JavaScript, Graph Algorithms, Priority Queues |
-| **[Vietnamese Flashcards](https://github.com/hwecn/vietnamese-flashcards)** · [Live demo](https://hwecn.github.io/vietnamese-flashcards/) | Practice common words in Vietnamese using flashcards with audio pronunciation and spaced repetition (using the Leitner system).| JavaScript, Spaced Repetition, Web Speech API |
+| **[Vietnamese Flashcards](https://github.com/hwecn/vietnamese-flashcards)** · [Live demo](https://hwecn.github.io/vietnamese-flashcards/) | Practice common words in Vietnamese using flashcards with audio pronunciation and spaced repetition (using the Leitner system). HAS VIDEO WALKTHROUGH.| JavaScript, Spaced Repetition, Web Speech API |
 
 [![Pathfinding Visualizer demo](https://raw.githubusercontent.com/hwecn/pathfinding-visualizer/main/images/demo.gif)](https://hwecn.github.io/pathfinding-visualizer/)
